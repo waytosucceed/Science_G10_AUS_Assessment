@@ -1,0 +1,397 @@
+{
+  "heading": "Assessment",
+  "topics": [
+    {
+        "heading": "Chemistry NL",
+        "questions": [
+  {
+    "questionNo": 1,
+    "question": "What is the mass of 0.5 mole of water molecules?<br><i>Hint: Molar mass of Water = 18g/mol</i>",
+    "options": [
+      { "text": "16g" },
+      { "text": "9g" },
+      { "text": "32g" },
+      { "text": "0.5g" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 2,
+    "question": "Calculate the number of molecules of sulphur (S<sub>8</sub>) present in 16g of solid sulphur.<br><i>Hint: Molar mass of Sulphur = 32g/mol</i>",
+    "options": [
+      { "text": "256 × 10<sup>22</sup>" },
+      { "text": "6.022 × 10<sup>23</sup>" },
+      { "text": "16 molecules" },
+      { "text": "3.76 × 10<sup>22</sup>" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 3,
+    "question": "The number of electrons in an element X is 15 and the number of neutrons is 16. Which of the following is the correct representation of the element?",
+    "options": [
+      { "text": "<sup>31</sup>X<sub>15</sub>" },
+      { "text": "<sup>31</sup>X<sub>16</sub>" },
+      { "text": "<sup>16</sup>X<sub>15</sub>" },
+      { "text": "<sup>15</sup>X<sub>16</sub>" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 4,
+    "question": "Which of the following are true for an element?",
+    "options": [
+      { "text": "1 and 2" },
+      { "text": "2 and 3" },
+      { "text": "3 and 4" },
+      { "text": "2 and 4" }
+    ],
+    "answer": 3,
+    "image": "./assests/images/question/1.png"
+  },
+  {
+    "questionNo": 5,
+    "question": "Match the following:",
+    "options": [
+      { "text": "1-A, 2-B, 3-C, 4-D" },
+      { "text": "1-B, 2-A, 3-D, 4-C" },
+      { "text": "1-D, 2-A, 3-B, 4-C" },
+      { "text": "1-C, 2-B, 3-D, 4-A" }
+    ],
+    "answer": 3,
+    "image": "./assests/images/question/2.png"
+  }
+]
+            
+      },
+      {
+        "heading": "Biology NL",
+        "questions": [
+  {
+    "questionNo": 1,
+    "question": "Electrical impulse travels in a neuron from:",
+    "options": [
+      { "text": "Dendrite → axon → axonal end → cell body" },
+      { "text": "Cell body → dendrite → axon → axonal end" },
+      { "text": "Dendrite → cell body → axon → axonal end" },
+      { "text": "Axonal end → axon → cell body → dendrite" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 2,
+    "question": "Junction between two neurons is called:",
+    "options": [
+      { "text": "Cell junction" },
+      { "text": "Neuro muscular junction" },
+      { "text": "Neural joint" },
+      { "text": "Synapse" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 3,
+    "question": "In humans, the life processes are controlled by:",
+    "options": [
+      { "text": "A) Nervous system" },
+      { "text": "B) Endocrine system" },
+      { "text": "Both A and B" },
+      { "text": "None of these" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 4,
+    "question": "Which gland in the human body is known as the “master gland”?",
+    "options": [
+      { "text": "Thyroid gland" },
+      { "text": "Adrenal gland" },
+      { "text": "Pituitary gland" },
+      { "text": "Hypothalamus" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 5,
+    "question": "Match the following:",
+    "options": [
+      { "text": "1-A, 2-B, 3-C, 4-D" },
+      { "text": "1-B, 2-A, 3-D, 4-C" },
+      { "text": "1-D, 2-A, 3-B, 4-C" },
+      { "text": "1-C, 2-B, 3-D, 4-A" }
+    ],
+    "answer": 2,
+    "image": "./assests/images/question/3.png"
+  }
+]
+
+                 
+      },
+      {
+        "heading": "Physics NL",
+        "questions": [
+  {
+    "questionNo": 1,
+    "question": "What is the maximum resistance which can be made using five resistors each of 1/5 Ω?",
+    "options": [
+      { "text": "1/5 Ω" },
+      { "text": "10 Ω" },
+      { "text": "5 Ω" },
+      { "text": "1 Ω" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 2,
+    "question": "What is the minimum resistance which can be made using five resistors each of 1/5 Ω?",
+    "options": [
+      { "text": "1/5 Ω" },
+      { "text": "1/10 Ω" },
+      { "text": "1/25 Ω" },
+      { "text": "1 Ω" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 3,
+    "question": "The bending of light as it enters from one medium to another is called:",
+    "options": [
+      { "text": "Reflection" },
+      { "text": "Refraction" },
+      { "text": "Dispersion" },
+      { "text": "Scattering" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 4,
+    "question": "A fuse in an electric circuit protects the circuit by:",
+    "options": [
+      { "text": "Increasing resistance" },
+      { "text": "Completing the circuit" },
+      { "text": "Melting when current is high" },
+      { "text": "Reducing voltage" }
+    ],
+    "answer": 2
+  }
+]
+
+                 
+      },
+      {
+        "heading": "Earth and space NL",
+        "questions": [
+  {
+    "questionNo": 1,
+    "question": "Which of the following is not an evidence of Continental Drift?",
+    "options": [
+      { "text": "Matching coastlines of Africa and South America" },
+      { "text": "Fossils of the same species on different continents" },
+      { "text": "Similar rock formations across continents" },
+      { "text": "Shape of mountains caused by erosion" }
+    ],
+    "answer": 3
+  }
+]
+
+
+                 
+      },
+      {
+        "heading": "Chemistry AL",
+        "questions": [
+  {
+    "questionNo": 1,
+    "question": "The following reaction is an example of a:<br> 4NH₃ (g) + 5O₂ (g) → 4NO (g) + 6H₂O (g)",
+    "options": [
+      { "text": "Displacement reaction" },
+      { "text": "Combination reaction" },
+      { "text": "Redox reaction" },
+      { "text": "Neutralisation reaction" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 2,
+    "question": "Which of the following are exothermic processes?",
+    "options": [
+      { "text": "1 and 2" },
+      { "text": "2 and 3" },
+      { "text": "3 and 4" },
+      { "text": "1 and 3" }
+    ],
+    "answer": 0,
+    "image": "./assests/images/question/4.png"
+  },
+  {
+    "questionNo": 3,
+    "question": "What happens when a solution of an acid is mixed with a solution of a base in a test tube?",
+    "options": [
+      { "text": "1 and 2" },
+      { "text": "1 and 3" },
+      { "text": "1 and 4" },
+      { "text": "Only 4" }
+    ],
+    "answer": 2,
+    "image": "./assests/images/question/5.png"
+  },
+  {
+    "questionNo": 4,
+    "question": "Which of the following gives the correct increasing order of acid strength?",
+    "options": [
+      { "text": "Water < acetic acid < hydrochloric acid" },
+      { "text": "Hydrochloric acid < acetic acid < water" },
+      { "text": "Water < hydrochloric acid < acetic acid" },
+      { "text": "Acetic acid < water < hydrochloric acid" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 5,
+    "question": "The elements A, B, C, D, and E have atomic numbers 9, 11, 17, 12 and 13 respectively.<br> Which pair of elements belongs to the same group?",
+    "options": [
+      { "text": "A and B" },
+      { "text": "B and D" },
+      { "text": "D and E" },
+      { "text": "A and C" }
+    ],
+    "answer": 3
+  }
+]
+
+
+                 
+      },
+      {
+        "heading": "Biology AL",
+        "questions": [
+  {
+    "questionNo": 1,
+    "question": "Exchange of genetic material takes place in:",
+    "options": [
+      { "text": "Asexual reproduction" },
+      { "text": "Sexual reproduction" },
+      { "text": "Budding" },
+      { "text": "Vegetative reproduction" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 2,
+    "question": "A zygote which has an X-chromosome inherited from the father will develop into a:",
+    "options": [
+      { "text": "Boy" },
+      { "text": "Girl" },
+      { "text": "X-chromosome does not determine the sex of a child" },
+      { "text": "Cannot say" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 3,
+    "question": "According to the evolutionary theory, formation of a new species is generally due to:",
+    "options": [
+      { "text": "Sudden creation by nature" },
+      { "text": "Accumulation of variations over several generations" },
+      { "text": "Clones formed during asexual reproduction" },
+      { "text": "Movement of individuals from one habitat to another" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 4,
+    "question": "The most accepted line of descent in human evolution is:",
+    "options": [
+      { "text": "Australopithecus → Ramapithecus → Homo sapiens → Homo habilis" },
+      { "text": "Australopithecus → Ramapithecus → Homo habilis → Homo erectus → Homo sapiens" },
+      { "text": "Homo erectus → Homo habilis → Homo sapiens" },
+      { "text": "Australopithecus → Ramapithecus → Homo erectus → Homo habilis → Homo sapiens" }
+    ],
+    "answer": 1
+  }
+]
+
+                 
+      },
+      {
+        "heading": "Physics AL",
+        "questions": [
+  {
+    "questionNo": 1,
+    "question": "Rocket works on the principle of conservation of ___________.",
+    "options": [
+      { "text": "Mass" },
+      { "text": "Energy" },
+      { "text": "Heat" },
+      { "text": "Momentum" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 2,
+    "question": "Slope of a velocity–time graph gives:",
+    "options": [
+      { "text": "The distance" },
+      { "text": "The displacement" },
+      { "text": "The velocity" },
+      { "text": "The acceleration" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 3,
+    "question": "An object of mass 2 kg is sliding with a constant velocity of 4 m/s on a frictionless horizontal table. The force required to keep the object moving with same velocity is:",
+    "options": [
+      { "text": "32 N" },
+      { "text": "0 N" },
+      { "text": "2 N" },
+      { "text": "8 N" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 4,
+    "question": "In case of negative work, the angle between the force and displacement is:",
+    "options": [
+      { "text": "0°" },
+      { "text": "45°" },
+      { "text": "90°" },
+      { "text": "180°" }
+    ],
+    "answer": 3
+  }
+]
+
+
+                 
+      },
+      {
+        "heading": "Earth and Space AL",
+        "questions": [
+  {
+    "questionNo": 1,
+    "question": "Which gas was absent in Earth’s early atmosphere?",
+    "options": [
+      { "text": "Nitrogen" },
+      { "text": "Carbon dioxide" },
+      { "text": "Oxygen" },
+      { "text": "Ammonia" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 2,
+    "question": "Which of the following is not a greenhouse gas?",
+    "options": [
+      { "text": "Methane" },
+      { "text": "Nitrous oxide" },
+      { "text": "Ozone" },
+      { "text": "Nitrogen" }
+    ],
+    "answer": 3
+  }
+]
+            
+      }
+  ]
+}
